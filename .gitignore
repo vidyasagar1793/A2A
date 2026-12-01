@@ -12,6 +12,8 @@ __pycache__/
 htmlcov/
 .venv/
 venv/
+.uv-cache/
+.uv-python/
 
 # Node.js
 node_modules/

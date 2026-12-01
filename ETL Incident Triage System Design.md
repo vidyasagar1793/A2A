@@ -38,9 +38,6 @@ The system receives alerts about failed ETL pipeline runs, delegates diagnosis t
 - Security: authenticated service-to-service calls, least-privilege data access, untrusted-input handling for logs.
 - Observability: every incident traceable end to end across services.
 
-**Constraints**
-
-- No Claude models; no local models; Gemini free tier is the only LLM, behind a swappable wrapper.
 
 ## 3. Architecture
 
